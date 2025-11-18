@@ -2,7 +2,7 @@
 
 namespace _291025_NVE.Validators
 {
-    public class GlobalExceptionMiddleware
+    public class GlobalExceptionMiddleware //json
     {
         private readonly RequestDelegate _next;
         private readonly ILogger<GlobalExceptionMiddleware> _logger;

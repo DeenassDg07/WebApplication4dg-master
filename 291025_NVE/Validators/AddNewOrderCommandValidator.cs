@@ -5,7 +5,7 @@ using Microsoft.EntityFrameworkCore;
 
 namespace _291025_NVE.Validators
 {
-    public class AddNewOrderCommandValidator : IValidator<AddNewOrderCommand>
+    public class AddNewOrderCommandValidator : IValidator<AddNewOrderCommand> // Пустой заказ
     {
         public async Task<IEnumerable<string>> ValidateAsync(AddNewOrderCommand request, CancellationToken ct)
         {

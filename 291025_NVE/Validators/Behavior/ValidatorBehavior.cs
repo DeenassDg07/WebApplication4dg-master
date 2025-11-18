@@ -4,7 +4,7 @@ using System.ComponentModel.DataAnnotations;
 
 namespace _291025_NVE.Validators.Behavior
 {
-    public interface IValidator<TRequest>
+    public interface IValidator<TRequest>  //ошибки
     {
         Task<IEnumerable<string>> ValidateAsync(TRequest request, CancellationToken ct);
     }

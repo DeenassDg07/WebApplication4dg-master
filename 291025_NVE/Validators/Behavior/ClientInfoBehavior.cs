@@ -2,14 +2,14 @@
 using MyMediator.Interfaces;
 using MyMediator.Types;
 
-namespace _291025_NVE.Validators.Behavior
+namespace _291025_NVE.Validators.Behavior // Собирает информацию
 {
     public class ClientInfoBehavior<TRequest, TResponse>(IHttpContextAccessor httpContextAccessor) : IPipelineBehavior<TRequest, TResponse>
     where TRequest : IRequest<TResponse>
     {
         public async Task<TResponse> HandleAsync(TRequest request, RequestHandlerDelegate<TResponse> next, CancellationToken cancellationToken)
         {
-            string ipAddress = httpContextAccessor.HttpContext?.Connection.RemoteIpAddress?.ToString() ?? "";
+            string ipAddress = httpContextAccessor.HttpContext?.Connection.RemoteIpAddress?.ToString() ?? ""; //сброс
             string userAgent = httpContextAccessor.HttpContext?.Request.Headers.UserAgent.ToString() ?? "";
             UserAdditionalInfo info = new(ipAddress, userAgent);
 
